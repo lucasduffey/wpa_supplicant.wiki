@@ -5,6 +5,8 @@ cd ~/Documents/Android/android-7.1.1_r10/external
 ln -s ~/Documents/wpa_supplicant/ wpa_supplicant
 ```
 
+# compiling examples
+```
 # prepare environment
 cd $AOSP_ROOT
 source build/envsetup.sh
@@ -15,6 +17,10 @@ JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 PATH=/usr/lib/jvm/java-8-openjdk-amd
 
 # result
 file out/target/product/bullhead/system/bin/wpa_supplicant
+```
+
+# compilation results
+example unstripped binary location: ```./out/target/product/bullhead/obj/EXECUTABLES/wpa_supplicant_intermediates/LINKED/wpa_supplicant```
 
 # Contributing
 
