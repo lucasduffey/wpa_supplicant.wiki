@@ -10,7 +10,7 @@ ln -s ~/Documents/wpa_supplicant/ wpa_supplicant
 # prepare environment
 cd $AOSP_ROOT
 source build/envsetup.sh
-lunch aosp_bullhead-userdebug
+lunch aosp_angler-userdebug
 
 # make - you DO need JAVA_HOME and PATH
 JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 PATH=/usr/lib/jvm/java-8-openjdk-amd64/bin:$PATH mm wpa_supplicant
