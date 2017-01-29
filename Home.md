@@ -1,8 +1,8 @@
 # linking
 ```
-# soft link in AOSP
+# cloning into AOSP
 cd ~/Documents/Android/android-7.1.1_r10/external
-ln -s ~/Documents/wpa_supplicant/ wpa_supplicant
+git clone git@github.com:lucasduffey/wpa_supplicant.git
 ```
 
 # compiling examples
