@@ -2,7 +2,7 @@
 ```
 # cloning into AOSP
 cd ~/Documents/Android/android-7.1.1_r10/external
-git clone git@github.com:lucasduffey/wpa_supplicant.git
+git clone git@github.com:lucasduffey/wpa_supplicant.git wpa_supplicant_8
 ```
 
 # compiling examples
