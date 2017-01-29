@@ -13,7 +13,7 @@ source build/envsetup.sh
 lunch aosp_angler-userdebug
 
 # make - you DO need JAVA_HOME and PATH
-JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 PATH=/usr/lib/jvm/java-8-openjdk-amd64/bin:$PATH mm wpa_supplicant
+JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 PATH=/usr/lib/jvm/java-8-openjdk-amd64/bin:$PATH mm wpa_supplicant -j32
 
 # result
 file out/target/product/bullhead/system/bin/wpa_supplicant
