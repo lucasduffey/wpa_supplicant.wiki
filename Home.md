@@ -22,6 +22,11 @@ file out/target/product/bullhead/system/bin/wpa_supplicant
 # compilation results
 example unstripped binary location: ```./out/target/product/bullhead/obj/EXECUTABLES/wpa_supplicant_intermediates/LINKED/wpa_supplicant```
 
+# cleaning
+```
+make clobber
+```
+
 # Contributing
 
 https://github.com/lucasduffey/android/wiki/contributing-to-AOSP
