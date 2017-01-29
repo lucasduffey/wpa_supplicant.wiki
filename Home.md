@@ -1,4 +1,22 @@
-Contributing
+# linking
+```
+# soft link in AOSP
+cd ~/Documents/Android/android-7.1.1_r10/external
+ln -s ~/Documents/wpa_supplicant/ wpa_supplicant
+```
+
+# prepare environment
+cd $AOSP_ROOT
+source build/envsetup.sh
+lunch aosp_bullhead-userdebug
+
+# make - you DO need JAVA_HOME and PATH
+JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 PATH=/usr/lib/jvm/java-8-openjdk-amd64/bin:$PATH mm wpa_supplicant
+
+# result
+file out/target/product/bullhead/system/bin/wpa_supplicant
+
+# Contributing
 
 https://github.com/lucasduffey/android/wiki/contributing-to-AOSP
 
