@@ -6,6 +6,8 @@ git clone git@github.com:lucasduffey/wpa_supplicant.git wpa_supplicant_8
 ```
 
 # compiling examples
+* How can I efficiently do this? to ensure a commit builds properly?
+* What CTS tests do I need to run to ensure it works properly? 
 ```
 # prepare environment
 cd $AOSP_ROOT
