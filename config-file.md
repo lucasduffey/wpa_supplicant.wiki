@@ -1,3 +1,4 @@
+```
 disable_scan_offload=1
 update_config=1
 device_name=hammerhead
@@ -25,3 +26,4 @@ network={
 	key_mgmt=WPA-PSK
 	priority=3
 }
+```
