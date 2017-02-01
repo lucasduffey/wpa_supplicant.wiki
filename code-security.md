@@ -10,3 +10,5 @@ os_strncpy - also not used
 ```
 snprintf - is used
 ```
+
+strlcpy should replace snprintf
